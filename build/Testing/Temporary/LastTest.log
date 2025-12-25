@@ -1,0 +1,82 @@
+Start testing: Dec 25 23:02 RTZ 2 (????)
+----------------------------------------------------------
+1/3 Testing: NPCFactoryTest.CreateNPC
+1/3 Test: NPCFactoryTest.CreateNPC
+Command: "C:/Users/Vlad12005/Desktop/laba_6/build/test/tests01.exe" "--gtest_filter=NPCFactoryTest.CreateNPC" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Vlad12005/Desktop/laba_6/build/test
+"NPCFactoryTest.CreateNPC" start time: Dec 25 23:02 RTZ 2 (????)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NPCFactoryTest.CreateNPC
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NPCFactoryTest
+[ RUN      ] NPCFactoryTest.CreateNPC
+[       OK ] NPCFactoryTest.CreateNPC (0 ms)
+[----------] 1 test from NPCFactoryTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NPCFactoryTest.CreateNPC" end time: Dec 25 23:02 RTZ 2 (????)
+"NPCFactoryTest.CreateNPC" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/3 Testing: NPCBattleTest.OrkKillsBear
+2/3 Test: NPCBattleTest.OrkKillsBear
+Command: "C:/Users/Vlad12005/Desktop/laba_6/build/test/tests01.exe" "--gtest_filter=NPCBattleTest.OrkKillsBear" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Vlad12005/Desktop/laba_6/build/test
+"NPCBattleTest.OrkKillsBear" start time: Dec 25 23:02 RTZ 2 (????)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NPCBattleTest.OrkKillsBear
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NPCBattleTest
+[ RUN      ] NPCBattleTest.OrkKillsBear
+Ork1 vs Bear1 - win
+[       OK ] NPCBattleTest.OrkKillsBear (0 ms)
+[----------] 1 test from NPCBattleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NPCBattleTest.OrkKillsBear" end time: Dec 25 23:02 RTZ 2 (????)
+"NPCBattleTest.OrkKillsBear" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/3 Testing: NPCBattleTest.SquirrelDoesNotFight
+3/3 Test: NPCBattleTest.SquirrelDoesNotFight
+Command: "C:/Users/Vlad12005/Desktop/laba_6/build/test/tests01.exe" "--gtest_filter=NPCBattleTest.SquirrelDoesNotFight" "--gtest_also_run_disabled_tests"
+Directory: C:/Users/Vlad12005/Desktop/laba_6/build/test
+"NPCBattleTest.SquirrelDoesNotFight" start time: Dec 25 23:02 RTZ 2 (????)
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NPCBattleTest.SquirrelDoesNotFight
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NPCBattleTest
+[ RUN      ] NPCBattleTest.SquirrelDoesNotFight
+[       OK ] NPCBattleTest.SquirrelDoesNotFight (0 ms)
+[----------] 1 test from NPCBattleTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NPCBattleTest.SquirrelDoesNotFight" end time: Dec 25 23:02 RTZ 2 (????)
+"NPCBattleTest.SquirrelDoesNotFight" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 25 23:02 RTZ 2 (????)

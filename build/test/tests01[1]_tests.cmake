@@ -1,0 +1,7 @@
+add_test([=[NPCFactoryTest.CreateNPC]=]  C:/Users/Vlad12005/Desktop/laba_6/build/test/tests01.exe [==[--gtest_filter=NPCFactoryTest.CreateNPC]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[NPCFactoryTest.CreateNPC]=]  PROPERTIES WORKING_DIRECTORY C:/Users/Vlad12005/Desktop/laba_6/build/test SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[NPCBattleTest.OrkKillsBear]=]  C:/Users/Vlad12005/Desktop/laba_6/build/test/tests01.exe [==[--gtest_filter=NPCBattleTest.OrkKillsBear]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[NPCBattleTest.OrkKillsBear]=]  PROPERTIES WORKING_DIRECTORY C:/Users/Vlad12005/Desktop/laba_6/build/test SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+add_test([=[NPCBattleTest.SquirrelDoesNotFight]=]  C:/Users/Vlad12005/Desktop/laba_6/build/test/tests01.exe [==[--gtest_filter=NPCBattleTest.SquirrelDoesNotFight]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[NPCBattleTest.SquirrelDoesNotFight]=]  PROPERTIES WORKING_DIRECTORY C:/Users/Vlad12005/Desktop/laba_6/build/test SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
+set(  tests01_TESTS NPCFactoryTest.CreateNPC NPCBattleTest.OrkKillsBear NPCBattleTest.SquirrelDoesNotFight)

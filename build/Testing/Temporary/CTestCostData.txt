@@ -1,0 +1,4 @@
+NPCFactoryTest.CreateNPC 10 0.00129632
+NPCBattleTest.OrkKillsBear 10 0.00128549
+NPCBattleTest.SquirrelDoesNotFight 10 0.001309
+---
